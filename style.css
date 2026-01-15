@@ -1,0 +1,61 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Inter", sans-serif;
+    color: #343a40;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pagination{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 12px;
+}
+.btn{
+    width: 48px;
+    height: 48px;
+    border: 1px solid #087f5b;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn:hover{
+    background-color: #087f5b;
+    color: #fff;
+}
+.btn:hover .btn-icon{
+   stroke:#fff;
+}
+.btn-icon{
+    width: 24px;
+    height: 24px;
+    stroke: #087f5b;
+}
+.page-links:link ,
+.page-links:visited{
+    text-decoration: none;
+    font-size: 20px;
+    color: #343a40;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    
+}
+.page-links:hover,
+.page-links:active,
+.page-links--current.page-links{
+    background-color: #087f5b;
+    color: #fff;
+    border-radius: 50%;
+}
